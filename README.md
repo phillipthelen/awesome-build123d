@@ -18,6 +18,7 @@ If you want to contribute, please read [this](CONTRIBUTING.md).
 ## Editors, Customizers and IDEs
 
 
+* [allenwu-blip/talk-to-print](https://github.com/allenwu-blip/talk-to-print) - Local web page and command line that turn one sentence into a build123d program with named sizes, check the part, and export STL, STEP and 3MF (macOS only for now) ![AI-Synthesized](https://img.shields.io/badge/AI-Synthesized-blueviolet?style=flat-square "The majority of this codebase was generated using AI models based on human architectural design.")
 * [bernhard-42/Jupyter-CadQuery](https://github.com/bernhard-42/jupyter-cadquery) - View build123d objects in JupyterLab or in a standalone viewer for any IDE.
 * [bernhard-42/vscode-ocp-cad-viewer](https://github.com/bernhard-42/vscode-ocp-cad-viewer) - OCP VSCode CAD Viewer for OCP based Code-CAD (CadQuery, build123d) integrated into VS Code.
 * [bernard-42/build123d-studio](https://github.com/bernhard-42/build123d-studio) - Standalone build123d IDE
